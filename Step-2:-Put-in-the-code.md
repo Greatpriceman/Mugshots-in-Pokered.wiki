@@ -27,5 +27,6 @@ It looks like an ordinary 2bpp load routine that ends in `call FarCopyData2`, bu
 	ld c, 4 ; how many tiles until it needs to loop``
 It'll be $C0 for a vanilla Pokered disassembly due to it being the first empty tile in VTiles1, which is the 5th row, there is room for 2 32x32 (4tilex4tile) mugshots. 
 
+as for why EnableLCD is there, well, we still have to enable it, it's still disabled at this point, we need it disabled so it could load the mugshot properly with no corruption.
 
 In the next step, we'll try to pin it on an NPC, and probably make one ourselves.
